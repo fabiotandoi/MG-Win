@@ -1,0 +1,60 @@
+# OS metadata
+.DS_Store
+**/.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build outputs
+dist/
+.local/
+ui/tauri/dist/
+ui/tauri/node_modules/
+ui/tauri/src-tauri/target/
+
+# Generated local binaries
+tools/mg-core
+tools/mg-core.exe
+
+# Local RetroArch runtimes
+tools/RetroArch.app/
+tools/RetroArch/
+tools/RetroArch-Win64/
+
+# ROM files and other copyrighted game dumps
+roms/**
+!roms/
+!roms/README.md
+!roms/**/
+!roms/**/.gitkeep
+
+# User-owned BIOS/system files
+bios/**
+!bios/
+!bios/.gitkeep
+
+# Runtime/user data
+saves/**
+!saves/
+!saves/.gitkeep
+states/**
+!states/
+!states/.gitkeep
+cheats/**
+!cheats/
+!cheats/.gitkeep
+
+# Local generated RetroArch runtime config
+runtime/
+
+# User library data
+config/games.json
+images/**
+!images/
+!images/.gitkeep
+cores/**
+!cores/
+!cores/.gitkeep
+
+# Downloaded third-party runtime archives/binaries used during packaging
+vendor/retroarch/archives/
+vendor/retroarch/runtime/

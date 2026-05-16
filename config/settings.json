@@ -1,0 +1,26 @@
+{
+  "retroarchApp": "",
+  "preferLocalRetroArch": true,
+  "displayMode": "windowed",
+  "escapeToQuit": true,
+  "keyboardControls": {
+    "up": "up",
+    "down": "down",
+    "left": "left",
+    "right": "right",
+    "coin": "rshift",
+    "start": "enter",
+    "button1": "z",
+    "button2": "x",
+    "button3": "a",
+    "button4": "s",
+    "button5": "q",
+    "button6": "w"
+  },
+  "coreBySystem": {
+    "nes": "cores/fceumm_libretro.dll",
+    "arcade": "cores/fbneo_libretro.dll",
+    "megadrive": "cores/genesis_plus_gx_libretro.dll",
+    "mastersystem": "cores/genesis_plus_gx_libretro.dll"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "version": "1.22.2",
+  "source": "https://buildbot.libretro.com/stable/1.22.2/",
+  "platforms": {
+    "windows-x64": {
+      "retroarch": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch.7z",
+      "cores": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch_cores.7z",
+      "runtimePath": "tools/RetroArch/retroarch.exe"
+    },
+    "linux-x64": {
+      "retroarch": "https://buildbot.libretro.com/stable/1.22.2/linux/x86_64/RetroArch.7z",
+      "cores": "https://buildbot.libretro.com/stable/1.22.2/linux/x86_64/RetroArch_cores.7z",
+      "runtimePath": "tools/retroarch/retroarch"
+    },
+    "linux-arm64": {
+      "note": "No official 1.22.2 Linux ARM64 portable archive is published in the stable buildbot tree. Raspberry/ARM64 builds should use the distribution RetroArch package or a dedicated ARM64 build source.",
+      "runtimePath": "retroarch"
+    }
+  }
+}
